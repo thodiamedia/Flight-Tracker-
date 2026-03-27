@@ -1,0 +1,5 @@
+{
+  "name": "Flight Tracker",
+  "description": "A free, unlimited, live flight tracker to check real-time flight status, departures, and arrivals.",
+  "requestFramePermissions": []
+}
